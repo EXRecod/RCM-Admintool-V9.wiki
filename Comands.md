@@ -193,7 +193,7 @@ New fun messages - gj, shit, wp, n1.
 
 !getss id - admin command(get player screenshot) [update]                    
 
-# **Update [July 4, 2020] - Administrator commands .**
+# **Update [July 4, 2020] - Administrator commands | database location:  cfg/_groups_database.ini  .**
 
 groups list = admin;moder;vip;donat;moderator;registered;guest;administrator; 
 
