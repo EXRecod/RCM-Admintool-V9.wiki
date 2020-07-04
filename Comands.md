@@ -193,3 +193,16 @@ New fun messages - gj, shit, wp, n1.
 
 !getss id - admin command(get player screenshot) [update]                    
 
+# **Update [July 4, 2020] - Administrator commands .**
+
+groups list = admin;moder;vip;donat;moderator;registered;guest;administrator; 
+
+!group+ vip 3  - Add player for current game server in vip group, 3 is player Num, (num find with !num !list etc.)(in 3 place you can use player guid)
+
+!group- vip 3  - Delete player from current game server in vip group, 3 is player Num, (num find with !num !list etc.)(in 3 place you can use player guid)
+
+!group+all vip 3  - Add player for all game servers in vip group, 3 is player Num, (num find with !num !list etc.)(in 3 place you can use player guid)
+
+!group-all vip 3  - Delete player from all game servers in vip group, 3 is player Num, (num find with !num !list etc.)(in 3 place you can use player guid)
+
+ 
