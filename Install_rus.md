@@ -31,7 +31,7 @@
 # КАК УСТАНОВИТЬ в GNU/LINUX (DEBIAN, UBUNTU..) 
 
 ## Открыть временную папку
-cd /tmp
+sudo cd /tmp
 
 ## Загрузите мод с GitHub
 sudo wget https://github.com/EXRecod/RCM-Admintool-V9/archive/master.zip
@@ -46,14 +46,14 @@ sudo apt-get install unzip
 sudo unzip ReCodMod-RCM-Admintool-V9-master.zip -d /opt/rcm/
  
 ## перейти в папку настроек
-cd /opt/rcm/cfg/
+sudo cd /opt/rcm/cfg/
 
 ## Нужно редактировать cfg/servers.cfg и (cfg/_settings.ini раздел [sql_support]) для начала работы RCM AdminMod.
 
 ## Другие файлы вы можете отредактировать позже _administrator.ini и _groups_database.ini (это управление модом от чата, управление группами).
 
 ## перейти в папку rcm
-cd /opt/rcm/
+sudo cd /opt/rcm/
 
 ## Все установлено. Приступим, все сообщения от вашего игрового сервера вы видите в терминале RCM.
 sudo sh go.sh
@@ -63,7 +63,7 @@ sudo sh go.sh
 --------------------------------------------------------------
 ## Для запуска,перезапуска,остановки RCM в следующий раз выполните следующие действия!
 ### 1| перейти в rcm папку
-cd /opt/rcm/
+sudo cd /opt/rcm/
 ### 2| Для запуска или перезапуска  go.sh
 sudo sh go.sh
 ### 3| Для отключения всех процессов RCM используйте
