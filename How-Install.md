@@ -36,7 +36,7 @@ sudo apt-get install unzip
 #Unpack to folder
 sudo unzip ReCodMod-RCM-Admintool-V9-master.zip -d /opt/rcm/
  
-# go to myserver, when you changed it before
+# go to rcm/cfg
 cd /opt/rcm/cfg/
 
 **Edit this file from servers.cfg**
@@ -48,7 +48,7 @@ sudo nano _administrator.ini
 
 etc.
 
-# go to myserver, when you changed it before
+# go to rcm, when you changed it before
 cd /opt/rcm/
 
 # All installed. Lets starting, all messages from your game server you see in RCM terminal. In 
